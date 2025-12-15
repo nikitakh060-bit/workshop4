@@ -1,0 +1,27 @@
+[
+    {
+        "name": "Nikita",
+        "email": "nikitakh060@gmail.com",
+        "password": "123456"
+    },
+    {
+        "name": "Nikita ",
+        "email": "nikitakh060@gmail.com",
+        "password": "$2y$12$BiKQiGe3j5kc6Oh9dqj96ubeYE2Mf3nFd76dIJzSaqwAEYm1.2x4q"
+    },
+    {
+        "name": "Pranjal",
+        "email": "pranjal1234@gmail.com",
+        "password": "$2y$12$XLf46R3o2zw.xyGpKOyHeuJAUjrDWhdDemYvkG3FYQxyamR7t.7x."
+    },
+    {
+        "name": "Nikita",
+        "email": "nikitakh060@gmail.com",
+        "password": "$2y$12$PCKK8vgLP1hbnVPVO4\/H8.HM1NHwbCyp4g\/XXqm4vbBdpV1.e1bRe"
+    },
+    {
+        "name": "Nikita",
+        "email": "nikitakh060@gmail.com",
+        "password": "$2y$12$bOXemH2dTpSTxSmCHD1oFuLLcgRlwgoGwvVrUU.Q30.LKLLKfp8US"
+    }
+]

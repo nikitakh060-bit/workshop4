@@ -1,0 +1,95 @@
+/* Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff9c4; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Form Container */
+.registration-form {
+    background-color: #1a237f; 
+    padding: 40px 30px;
+    border-radius: 12px;
+    width: 400px;
+    box-sizing: border-box;
+    color: #fff; 
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2); 
+}
+
+/* Form Title */
+.registration-form h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 26px;
+    color: #ffcc00; 
+}
+
+/* Table Layout */
+.form-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.form-table td {
+    padding: 10px 5px;
+    vertical-align: middle;
+}
+
+/* Labels */
+.form-table label {
+    font-weight: bold;
+    color: #ffeb3b; 
+}
+
+/* Inputs */
+.form-table input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+.form-table input:focus {
+    border-color: #ffcc00; 
+    outline: none;
+}
+
+/* Button */
+.registration-form button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 20px;
+    background-color: #3949ab; 
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.registration-form button:hover {
+    background-color: #283593; 
+}
+
+/* Error Messages */
+.error {
+    color: #ff5252; 
+    font-size: 14px;
+    display: block;
+    margin-top: 4px;
+}
+
+/* Success Message */
+.success {
+    color: #00e676; 
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 15px;
+}
